@@ -1,0 +1,17 @@
+h1 {
+    text-align: center;
+}
+
+p {
+    width: 400px;
+    margin: 0 auto;
+}
+
+#name {
+    color: seagreen;
+    background-color: lightskyblue;
+}
+
+.link {
+    border: 2px solid black;
+}
